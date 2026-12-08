@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aluguéis na Reforma Tributária: PF, PJ ou Holding? | Sergio Lima</title>
+  <meta name="description" content="Descubra se sua carteira de aluguéis entra no IBS e na CBS pela Lei Complementar 214, compare Pessoa Física x Holding e planeje seus imóveis com o contador Sergio Lima.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Sergio Lima | Lima Empresarial">
+  <meta property="og:url" content="https://sergio-lima.vercel.app/alugueis">
+  <meta property="og:title" content="Aluguéis na Reforma Tributária: PF, PJ ou Holding?">
+  <meta property="og:description" content="Simule os limites da Pessoa Física, compare redutores de 70% e 40% e planeje seu patrimônio com Sergio Lima.">
+  <meta property="og:image" content="https://sergio-lima.vercel.app/assets/og-alugueis.jpg?v=5">
+  <meta property="og:image:secure_url" content="https://sergio-lima.vercel.app/assets/og-alugueis.jpg?v=5">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aluguéis na Reforma Tributária: PF, PJ ou Holding - Sergio Lima">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aluguéis na Reforma Tributária: PF, PJ ou Holding?">
+  <meta name="twitter:description" content="Simule os limites da Pessoa Física, compare redutores de 70% e 40% e planeje seu patrimônio com Sergio Lima.">
+  <meta name="twitter:image" content="https://sergio-lima.vercel.app/assets/og-alugueis.jpg?v=5">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="alugueis.css">
+</head>
+<body>
+  <header class="alu-header" id="alu-header">
+    <div class="container alu-header-inner">
+      <a href="#topo-alugueis" class="alu-brand">Sergio Lima</a>
+      <button class="alu-nav-toggle" id="alu-nav-toggle" type="button" aria-expanded="false" aria-controls="alu-nav" aria-label="Abrir menu de navegação">
+        <span class="alu-nav-line"></span>
+        <span class="alu-nav-line"></span>
+      </button>
+      <nav class="alu-nav" id="alu-nav" aria-label="Navegação principal">
+        <a href="/reforma-rural">Produtor Rural</a>
+        <a href="#simulador-alugueis">Simulador</a>
+        <a href="#pf-holding">PF x Holding</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="#prazos">Prazos</a>
+        <a href="#faq">Dúvidas</a>
+        <a href="#contato" class="alu-nav-cta">Marcar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Arquitetônico Full-Bleed com Painel de 3 Regras Vivas -->
+    <section class="alu-hero" id="topo-alugueis">
+      <img src="assets/imoveis-hero.jpg" alt="Edifícios residenciais e comerciais modernos espelhados no Brasil" class="alu-hero-bg">
+      <div class="alu-hero-scrim" aria-hidden="true"></div>
+      <div class="container alu-hero-content">
+        <div class="alu-hero-main">
+          <h1>Aluguéis na Reforma Tributária: a nova conta entre PF, PJ e Holding.</h1>
+          <p class="alu-hero-sub">Descubra se sua carteira entra no IBS e na CBS pela Lei Complementar 214 e planeje seus imóveis com o contador Sergio Lima.</p>
+          <a href="#contato" class="alu-btn alu-btn-copper">Avaliar minha carteira de imóveis</a>
+        </div>
+
+        <div class="alu-hero-strip" aria-label="Regras-chave da Lei Complementar 214 para locações">
+          <div class="alu-strip-item">
+            <strong class="alu-strip-num">Redução de 70%</strong>
+            <span>Locação tradicional residencial e comercial</span>
+          </div>
+          <div class="alu-strip-item">
+            <strong class="alu-strip-num">Redutor social de R$ 600/mês</strong>
+            <span>Abatimento na base de cada imóvel residencial</span>
+          </div>
+          <div class="alu-strip-item">
+            <strong class="alu-strip-num">Redução de 40%</strong>
+            <span>Locação por temporada (contratos até 90 dias)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Simulador Horizontal "Painel de Controle Patrimonial" -->
+    <section class="alu-section alu-bg-stone" id="simulador-alugueis">
+      <div class="container">
+        <div class="alu-head-split">
+          <h2>Descubra agora se os seus aluguéis na Pessoa Física entram no IBS e na CBS</h2>
+          <p class="alu-head-intro">Informe quantos imóveis estão alugados, a receita mensal total e o perfil principal da locação. O painel calcula na hora o enquadramento pela LC 214.</p>
+        </div>
+
+        <div class="alu-workbench">
+          <div class="alu-workbench-bar">
+            <p>INFORME SEUS ALUGUÉIS E SIMULE O IMPACTO NA HORA</p>
+            <span class="alu-finger-down" aria-hidden="true">👇</span>
+          </div>
+
+          <form class="alu-inputs-row" id="alugueis-sim-form" novalidate>
+            <div class="alu-field">
+              <label for="alu-imoveis">IMÓVEIS LOCADOS</label>
+              <input type="number" id="alu-imoveis" min="1" max="500" value="4" inputmode="numeric">
+            </div>
+
+            <div class="alu-field">
+              <label for="alu-mensal">RECEITA MENSAL TOTAL (R$)</label>
+              <input type="text" id="alu-mensal" value="22.000" inputmode="numeric" placeholder="Ex.: 22.000">
+            </div>
+
+            <div class="alu-field">
+              <label for="alu-tipo">TIPO DE LOCAÇÃO</label>
+              <select id="alu-tipo">
+                <option value="residencial">Locação residencial de longa duração</option>
+                <option value="comercial">Locação comercial</option>
+                <option value="temporada">Locação por temporada (até 90 dias)</option>
+                <option value="mista">Carteira mista (residencial e comercial)</option>
+              </select>
+            </div>
+          </form>
+
+          <div class="alu-results-split" aria-live="polite">
+            <div class="alu-result-diag">
+              <h3 id="alu-status">Contribuinte provável de IBS e CBS na Pessoa Física</h3>
+              <p id="alu-detail">Com 4 imóveis locados e receita anual estimada em R$ 264.000, você supera o critério legal de mais de 3 imóveis e receita acima de R$ 240.000 ao ano. Na locação tradicional aplica-se redução de 70% na alíquota padrão e, para imóveis residenciais, o redutor social de R$ 600/mês por imóvel.</p>
+            </div>
+
+            <div class="alu-result-summary">
+              <div class="alu-metric-row">
+                <span class="alu-metric-label">Receita anual estimada</span>
+                <strong class="alu-metric-val" id="alu-anual-val">R$ 264.000</strong>
+              </div>
+              <div class="alu-metric-row">
+                <span class="alu-metric-label">Redutor social residencial estimado</span>
+                <strong class="alu-metric-val" id="alu-redutor-val">Até R$ 2.400/mês</strong>
+              </div>
+              <a href="#contato" class="alu-btn alu-btn-copper alu-btn-full">Agendar análise na planilha</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Comparativo Direto: Pessoa Física x Holding Patrimonial -->
+    <section class="alu-section alu-bg-white" id="pf-holding">
+      <div class="container">
+        <div class="alu-head-split">
+          <h2>Pessoa Física ou Holding Patrimonial: o que realmente muda na conta</h2>
+          <p class="alu-head-intro">Com a entrada do IBS e da CBS sobre aluguéis na Pessoa Física acima dos limites legais, a antiga vantagem automática da Holding mudou. Compare os cinco pontos principais.</p>
+        </div>
+
+        <div class="alu-table-wrap">
+          <table class="alu-compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Critério de comparação</th>
+                <th scope="col">Pessoa Física (PF)</th>
+                <th scope="col">Holding Patrimonial / PJ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="alu-col-key">Imposto sobre a renda</td>
+                <td>IRPF mensal no Carnê-Leão pela tabela progressiva (até 27,5%) sobre o valor líquido.</td>
+                <td>No Lucro Presumido, IRPJ e CSLL combinados giram em torno de 11,33% a 14,53% sobre a receita bruta.</td>
+              </tr>
+              <tr>
+                <td class="alu-col-key">IBS e CBS na LC 214</td>
+                <td>Só incide com mais de 3 imóveis e mais de R$ 240 mil/ano, ou receita acima de R$ 288 mil/ano.</td>
+                <td>Pessoa Jurídica locadora é contribuinte regular desde o primeiro imóvel, aplicando os redutores legais.</td>
+              </tr>
+              <tr>
+                <td class="alu-col-key">Redutor social de R$ 600</td>
+                <td>Aplicável na locação residencial de longa duração para abater a base de cálculo por imóvel.</td>
+                <td>Também aplicável na locação residencial, somado à redução de 70% da alíquota padrão.</td>
+              </tr>
+              <tr>
+                <td class="alu-col-key">Contratos antigos (3,65%)</td>
+                <td>Pode optar pelo regime transitório de 3,65% sobre a receita bruta para contratos anteriores a 16/01/2025 que cumpram os requisitos legais.</td>
+                <td>Igualmente elegível ao regime opcional de 3,65% nos contratos por prazo determinado formalizados antes da lei.</td>
+              </tr>
+              <tr>
+                <td class="alu-col-key">Custos e transferência</td>
+                <td>Zero custo de manutenção societária ou contabilidade de PJ se ficar abaixo dos limites da LC 214.</td>
+                <td>Exige atenção ao ITBI na integralização dos bens, taxas contábeis e planejamento sucessório (ITCMD).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Vitrine de Modalidades em Abas Verticais Laterais -->
+    <section class="alu-section alu-bg-stone" id="modalidades">
+      <div class="container">
+        <div class="alu-head-split">
+          <h2>Entenda cada modalidade de locação na nova legislação</h2>
+          <p class="alu-head-intro">Selecione o perfil de locação à esquerda para visualizar a regra específica, os redutores e a fotografia do segmento.</p>
+        </div>
+
+        <div class="alu-vertical-tabs-wrap">
+          <div class="alu-vtabs" role="tablist" aria-label="Modalidades de locação">
+            <button type="button" class="alu-vtab is-active" role="tab" aria-selected="true" data-op="residencial">
+              <strong class="alu-vtab-title">Locação Residencial</strong>
+              <span class="alu-vtab-meta">Redução de 70% + social de R$ 600/mês</span>
+            </button>
+            <button type="button" class="alu-vtab" role="tab" aria-selected="false" data-op="comercial">
+              <strong class="alu-vtab-title">Locação Comercial</strong>
+              <span class="alu-vtab-meta">Redução de 70% e créditos para inquilino PJ</span>
+            </button>
+            <button type="button" class="alu-vtab" role="tab" aria-selected="false" data-op="temporada">
+              <strong class="alu-vtab-title">Temporada (até 90 dias)</strong>
+              <span class="alu-vtab-meta">Regra de hotelaria com redução de 40%</span>
+            </button>
+            <button type="button" class="alu-vtab" role="tab" aria-selected="false" data-op="holding">
+              <strong class="alu-vtab-title">Holding Patrimonial / PJ</strong>
+              <span class="alu-vtab-meta">Análise global de renda, consumo e sucessão</span>
+            </button>
+          </div>
+
+          <article class="alu-vpanel" aria-live="polite">
+            <figure class="alu-vpanel-media">
+              <img src="assets/imoveis-residencial.jpg" alt="Edifício residencial moderno" id="op-photo">
+            </figure>
+            <div class="alu-vpanel-body">
+              <h3 id="op-title">Locação Residencial</h3>
+              <p class="alu-vpanel-lead" id="op-enquadramento">Cadastro PFAE (30/11/2026) | Redução de 70% + redutor social de R$ 600/mês por imóvel</p>
+
+              <div class="alu-vpanel-rows">
+                <div class="alu-vrow">
+                  <span class="alu-vrow-label">Quem é alcançado</span>
+                  <p id="op-queme">Pessoa física com mais de 3 imóveis distintos locados e receita acima de R$ 240 mil/ano, ou receita anual acima de R$ 288 mil mesmo com menos imóveis, além de pessoas jurídicas locadoras.</p>
+                </div>
+                <div class="alu-vrow">
+                  <span class="alu-vrow-label">Regra de cálculo</span>
+                  <p id="op-calculo">Redução de 70% na alíquota padrão de IBS e CBS e desconto de R$ 600 por mês na base de cálculo de cada imóvel residencial locado (atualizado pelo IPCA).</p>
+                </div>
+                <div class="alu-vrow">
+                  <span class="alu-vrow-label">Atenção contratual</span>
+                  <p id="op-verificar">Avaliar se contratos por prazo determinado firmados antes de 16/01/2025 atendem aos requisitos formais para o regime opcional de transição com alíquota de 3,65% sobre a receita bruta.</p>
+                </div>
+              </div>
+
+              <a href="#contato" class="alu-btn alu-btn-copper" id="op-cta">Marcar consulta para esta modalidade</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Mosaico Editorial Assimétrico: Regras da LC 214 e PFAE -->
+    <section class="alu-section alu-bg-white" id="regras-lc214">
+      <div class="container alu-mosaic-grid">
+        <figure class="alu-mosaic-media">
+          <img src="assets/imoveis-comercial.jpg" alt="Centro empresarial e edifícios comerciais no Brasil" loading="lazy">
+        </figure>
+
+        <div class="alu-mosaic-copy">
+          <h2>Quatro cuidados práticos antes de renovar contratos ou abrir empresa</h2>
+          <p class="alu-mosaic-intro">Pequenos detalhes documentais definem se o proprietário consegue aproveitar o regime transitório ou evitar tributação desnecessária.</p>
+
+          <div class="alu-divider-list">
+            <div class="alu-divider-item">
+              <h3>Cadastro PFAE no Gov.br sem virar empresa</h3>
+              <p>A pessoa física em operações com bens imóveis utiliza o cadastro PFAE (disponível a partir de 30 de novembro de 2026 via Gov.br Prata ou Ouro). A inscrição no CNPJ não transforma o proprietário em pessoa jurídica.</p>
+            </div>
+            <div class="alu-divider-item">
+              <h3>Contratos antigos no regime opcional de 3,65%</h3>
+              <p>Contratos por prazo determinado anteriores a 16/01/2025 podem optar pela alíquota de 3,65% sobre a receita bruta (IBS e CBS), desde que comprovados por escritura pública, registro em cartório ou meio eletrônico previsto em lei.</p>
+            </div>
+            <div class="alu-divider-item">
+              <h3>Separação contábil da locação por temporada</h3>
+              <p>Contratos curtos de até 90 dias seguem a regra de hotelaria (redução de 40%), enquanto locações longas têm redução de 70%. Misturar receitas sem controle pode elevar a carga da carteira inteira.</p>
+            </div>
+            <div class="alu-divider-item">
+              <h3>Negociação de créditos em aluguéis comerciais</h3>
+              <p>Quando o inquilino é uma empresa no regime regular do IBS e da CBS, o crédito fiscal gerado pelo aluguel vira argumento direto na negociação comercial do contrato.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Faixa Contínua de Prazos (2025 a 2033) em Fundo Grafite -->
+    <section class="alu-section alu-bg-ink" id="prazos">
+      <div class="container">
+        <div class="alu-head-split alu-head-dark">
+          <h2>Cronograma completo de 2025 a 2033 para imóveis e aluguéis</h2>
+          <p class="alu-head-intro">Veja todas as etapas lado a lado para acompanhar a transição sem perder o prazo de registro de contratos ou planejamento patrimonial.</p>
+        </div>
+
+        <div class="alu-timeline-grid">
+          <article class="alu-timeline-col">
+            <strong class="alu-tl-date">16 Jan / 2025</strong>
+            <h3>Corte dos contratos antigos</h3>
+            <p>Publicação da LC 214/2025 definindo a data de corte para contratos por prazo determinado elegíveis ao regime opcional de 3,65%.</p>
+          </article>
+          <article class="alu-timeline-col">
+            <strong class="alu-tl-date">30 Nov / 2026</strong>
+            <h3>Liberação do PFAE no Gov.br</h3>
+            <p>Abertura da 1ª versão do CNPJ para Pessoa Física com Atividade Econômica (inscrição e alteração via Gov.br Prata ou Ouro; baixa em dez/2026).</p>
+          </article>
+          <article class="alu-timeline-col">
+            <strong class="alu-tl-date">Jan / 2027</strong>
+            <h3>Entrada plena da CBS</h3>
+            <p>Extinção de PIS e Cofins e cobrança integral da CBS sobre locações enquadradas, já com impacto efetivo no fluxo de caixa.</p>
+          </article>
+          <article class="alu-timeline-col">
+            <strong class="alu-tl-date">2029 a 2032</strong>
+            <h3>Avanço gradual do IBS</h3>
+            <p>Escalonamento de 10% ao ano do IBS enquanto ICMS e ISS recuam na mesma proporção, exigindo revisão anual das planilhas.</p>
+          </article>
+          <article class="alu-timeline-col">
+            <strong class="alu-tl-date">2033</strong>
+            <h3>Sistema definitivo</h3>
+            <p>Vigência integral de IBS e CBS no mercado imobiliário, mantendo os redutores de 70%, 40% e o redutor social residencial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Consultoria Sergio Lima + FAQ -->
+    <section class="alu-section alu-bg-stone" id="consultoria">
+      <div class="container alu-about-grid">
+        <figure class="alu-about-photo">
+          <img src="assets/sergio-portrait.jpg" alt="Contador Sergio Lima, especialista em Reforma Tributária e planejamento imobiliário" loading="lazy">
+          <figcaption>Sergio Lima, contador da Lima Empresarial, especialista em planejamento tributário para aluguéis, imóveis e holdings.</figcaption>
+        </figure>
+
+        <div class="alu-about-copy">
+          <h2>Planejamento patrimonial com números na mesa, sem achismo</h2>
+          <p>Na Lima Empresarial, analisamos cada imóvel da sua carteira para responder com precisão se é melhor permanecer na Pessoa Física, ajustar contratos vigentes ou estruturar uma Holding Patrimonial.</p>
+
+          <div class="alu-divider-list">
+            <div class="alu-divider-item">
+              <h3>Auditoria completa da carteira</h3>
+              <p>Mapeamos quantidade de imóveis, valores mensais, aluguéis por temporada e contratos anteriores a 16/01/2025.</p>
+            </div>
+            <div class="alu-divider-item">
+              <h3>Simulação comparativa PF x PJ x Holding</h3>
+              <p>Cruzamos IRPF, IRPJ, CSLL, IBS, CBS, custos contábeis e ITBI na mesma planilha antes de qualquer mudança.</p>
+            </div>
+            <div class="alu-divider-item">
+              <h3>Treinamentos para imobiliárias e escritórios</h3>
+              <p>Capacitamos equipes de administração de locações e contadores para orientar proprietários com segurança.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container alu-faq-wrap" id="faq">
+        <div class="alu-faq-intro">
+          <h2>Perguntas frequentes sobre aluguéis</h2>
+          <p>Dúvidas mais comuns de proprietários, investidores e imobiliárias sobre a Lei Complementar 214.</p>
+        </div>
+
+        <div class="alu-faq-list">
+          <details class="alu-faq-item" open>
+            <summary>Quem recebe aluguel na Pessoa Física sempre vai pagar IBS e CBS?</summary>
+            <p>Não. A Pessoa Física só passa a ser contribuinte do IBS e da CBS na locação se tiver mais de 3 imóveis distintos locados com receita anual superior a R$ 240 mil, ou se ultrapassar R$ 288 mil ao ano independentemente do número de imóveis.</p>
+          </details>
+
+          <details class="alu-faq-item">
+            <summary>Qual é a diferença entre locação residencial comum e aluguel por temporada?</summary>
+            <p>A locação residencial de longa duração tem redução de 70% na alíquota padrão e redutor social de R$ 600 por mês por imóvel. Já a locação por temporada (contratos até 90 dias) segue regra análoga à hotelaria, com redução de 40% na alíquota.</p>
+          </details>
+
+          <details class="alu-faq-item">
+            <summary>O cadastro PFAE transforma o proprietário de imóveis em empresa?</summary>
+            <p>Não. O cadastro PFAE no Portal da Receita Federal tem caráter estritamente cadastral para o IBS e a CBS. O proprietário continua como Pessoa Física e segue declarando o Imposto de Renda normalmente.</p>
+          </details>
+
+          <details class="alu-faq-item">
+            <summary>Ainda vale a pena abrir uma Holding Patrimonial?</summary>
+            <p>Depende da soma das rendas, das despesas dedutíveis, do custo de ITBI na transferência e do perfil dos inquilinos. Fazemos a conta exata na planilha antes de você tomar qualquer decisão.</p>
+          </details>
+
+          <details class="alu-faq-item">
+            <summary>Sergio Lima atende clientes e imobiliárias de outros estados?</summary>
+            <p>Sim. Atendemos proprietários, investidores, imobiliárias e escritórios contábeis em todo o Brasil, de forma presencial sob consulta ou online ao vivo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Formulário de Contato Direto -->
+    <section class="alu-section alu-bg-ink" id="contato">
+      <div class="container alu-contact-grid">
+        <div class="alu-contact-copy">
+          <h2>Se antecipe: marque uma consulta sobre aluguéis com Sergio Lima</h2>
+          <p>Preencha os dados ao lado para agendar sua análise patrimonial e tirar dúvidas direto no WhatsApp, ou fale pelos canais oficiais da Lima Empresarial.</p>
+          <div class="alu-contact-channels">
+            <div class="alu-channel">
+              <span class="alu-channel-label">WhatsApp direto</span>
+              <a href="https://wa.me/5596981152300?text=Ol%C3%A1%2C%20Sergio%20Lima.%20Gostaria%20de%20marcar%20uma%20consulta%20para%20tirar%20d%C3%BAvidas%20sobre%20alugu%C3%A9is%20e%20im%C3%B3veis%20na%20Reforma%20Tribut%C3%A1ria." target="whatsapp_sergio" rel="noopener" class="alu-channel-val">(96) 98115-2300</a>
+            </div>
+            <div class="alu-channel">
+              <span class="alu-channel-label">E-mail corporativo</span>
+              <a href="mailto:sergiolima@limaempresarial.com?subject=Consulta%20-%20Alugu%C3%A9is%20na%20Reforma%20Tribut%C3%A1ria" class="alu-channel-val">sergiolima@limaempresarial.com</a>
+            </div>
+            <div class="alu-channel">
+              <span class="alu-channel-label">Atendimento</span>
+              <p class="alu-channel-note">Planejamento tributário para locação de imóveis (PF, PJ e Holding), cadastro PFAE e treinamentos em todo o Brasil.</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="alu-form" id="proposal-form" novalidate>
+          <div class="alu-form-field">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Mariana Souza" required autocomplete="name">
+          </div>
+
+          <div class="alu-form-field">
+            <label for="cidade">Cidade e estado ou empresa</label>
+            <input type="text" id="cidade" name="cidade" placeholder="Ex.: Macapá - AP ou Imobiliária Horizonte" required>
+          </div>
+
+          <div class="alu-form-row">
+            <div class="alu-form-field">
+              <label for="perfil-imoveis">Perfil principal</label>
+              <select id="perfil-imoveis" name="perfil-imoveis">
+                <option value="Proprietário Pessoa Física">Proprietário Pessoa Física</option>
+                <option value="Investidor com vários imóveis">Investidor com vários imóveis</option>
+                <option value="Holding Patrimonial ou PJ">Holding Patrimonial ou PJ</option>
+                <option value="Locação por temporada (até 90 dias)">Locação por temporada (até 90 dias)</option>
+                <option value="Imobiliária ou escritório contábil">Imobiliária ou escritório contábil</option>
+              </select>
+            </div>
+            <div class="alu-form-field">
+              <label for="faixa-aluguel">Receita anual aproximada</label>
+              <select id="faixa-aluguel" name="faixa-aluguel">
+                <option value="Abaixo de R$ 240 mil/ano">Abaixo de R$ 240 mil/ano</option>
+                <option value="Entre R$ 240 mil e R$ 288 mil/ano">Entre R$ 240 mil e R$ 288 mil/ano</option>
+                <option value="Acima de R$ 288 mil/ano">Acima de R$ 288 mil/ano</option>
+                <option value="Ainda preciso apurar">Ainda preciso apurar</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="alu-form-field">
+            <label for="mensagem">Qual é a sua dúvida principal? (opcional)</label>
+            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Conte quantos imóveis possui, se há contratos comerciais ou se avalia abrir Holding."></textarea>
+          </div>
+
+          <button type="submit" class="alu-btn alu-btn-copper alu-btn-full">Enviar pelo WhatsApp para Sergio Lima</button>
+          <p class="alu-form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alu-footer">
+    <div class="container alu-footer-inner">
+      <div class="alu-footer-brand">
+        <span class="alu-footer-name">Sergio Lima</span>
+        <span class="alu-footer-role">Contador | Lima Empresarial | Aluguéis e Reforma Tributária</span>
+      </div>
+      <div class="alu-footer-links">
+        <a href="/reforma-rural">Produtor Rural</a>
+        <a href="#simulador-alugueis">Simulador</a>
+        <a href="#pf-holding">PF x Holding</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="mailto:sergiolima@limaempresarial.com">sergiolima@limaempresarial.com</a>
+      </div>
+      <div class="alu-footer-bottom">
+        <p class="alu-footer-copy">2026 Sergio Lima. Todos os direitos reservados.</p>
+        <div class="alu-visit-counter" id="visit-counter" aria-live="polite">
+          <span class="alu-visit-label">Visitas ao site:</span>
+          <strong class="alu-visit-value" id="visit-value">...</strong>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp (ZERO SVG) -->
+  <a
+    href="https://wa.me/5596981152300?text=Ol%C3%A1%2C%20Sergio%20Lima.%20Quero%20tirar%20d%C3%BAvidas%20sobre%20alugu%C3%A9is%20e%20im%C3%B3veis%20na%20Reforma%20Tribut%C3%A1ria."
+    class="alu-whatsapp-float"
+    target="whatsapp_sergio"
+    rel="noopener"
+    aria-label="Falar com Sergio Lima no WhatsApp"
+  >
+    <span>Falar no WhatsApp</span>
+  </a>
+
+  <script src="alugueis.js"></script>
+</body>
+</html>

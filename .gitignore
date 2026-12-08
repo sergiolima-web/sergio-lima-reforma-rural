@@ -1,0 +1,14 @@
+# Variáveis de ambiente e segredos (nunca subir para o GitHub)
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel
+
+# Dependências e arquivos temporários
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
